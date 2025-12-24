@@ -1,0 +1,20 @@
+{
+    "users": {
+        "amy": {
+            "password": "123456",
+            "balance": 29
+        },
+        "ll": {
+            "password": "123456",
+            "balance": 30
+        },
+        "jjj": {
+            "password": "ffff",
+            "balance": 10
+        },
+        "fhf": {
+            "password": "feifjiefj",
+            "balance": 0
+        }
+    }
+}
